@@ -14,7 +14,15 @@ A beginner-friendly desktop GUI application built in Python using **tkinter** th
 
 ## 📷 Screenshots
 
+<img width="300" height="330" alt="Screenshot 2025-08-01 at 9 05 33 PM" src="https://github.com/user-attachments/assets/e240e165-7ee4-47b6-b112-458663968320" />
+<img width="300" height="330" alt="Screenshot 2025-08-01 at 9 05 42 PM" src="https://github.com/user-attachments/assets/4f889202-74aa-4541-a06c-8fc8a40643a7" />
+<img width="565" height="330" alt="Screenshot 2025-08-01 at 7 12 18 PM" src="https://github.com/user-attachments/assets/f8549b62-49d4-4b2a-8900-5a9dc2da2270" />
 
+---
+
+## 🎥 Demo Video
+
+https://github.com/user-attachments/assets/0669542f-814f-4560-aa88-b854f5c8239d
 
 ---
 
